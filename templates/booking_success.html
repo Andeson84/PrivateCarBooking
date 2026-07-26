@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Submitted</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Elexory Private Car</div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/booking">Book Again</a>
+        <a href="/login">Login</a>
+    </div>
+</nav>
+
+<div class="form-container">
+
+    <h1>Booking Submitted Successfully</h1>
+
+    <p class="success-text">
+        Thank you. Your private car booking has been received.
+    </p>
+
+    <p class="success-text">
+        Your current booking status is Pending.
+    </p>
+
+    <a href="/" class="page-button">Return to Homepage</a>
+
+</div>
+
+</body>
+</html>

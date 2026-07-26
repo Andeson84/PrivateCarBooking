@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Private Car Booking System</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            Elexory Private Car
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/booking">Book Now</a>
+            <a href="/login">Login</a>
+            <a href="/register">Register</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Private Car Booking Management System</h1>
+
+            <p>
+                Book your airport transfer, hotel transport,
+                business trip or private journey in advance.
+            </p>
+
+            <a href="/booking" class="booking-button">
+                Book a Car
+            </a>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Airport Transfer</h3>
+                <p>
+                    Reliable pickup and drop-off service
+                    for airport passengers.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Hotel Transfer</h3>
+                <p>
+                    Comfortable transportation for hotel
+                    guests and family travellers.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Corporate Travel</h3>
+                <p>
+                    Professional private transport for
+                    meetings and business appointments.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            © 2026 Elexory Private Car Service.
+            All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
